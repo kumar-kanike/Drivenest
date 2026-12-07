@@ -1,0 +1,16 @@
+{
+  "name": "drive-nest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Drive Nest - vehicle rental platform (React + Node/Express + MySQL)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "build": "npm run install:all && npm --prefix frontend run build",
+    "start": "node backend/server.js",
+    "db:setup": "npm --prefix backend run db:setup",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}

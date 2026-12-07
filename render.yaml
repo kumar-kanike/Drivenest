@@ -1,0 +1,18 @@
+# Render.com blueprint: one web service runs the API AND the React website.
+# The MySQL database is hosted separately (see README, "Deploy").
+services:
+  - type: web
+    name: drive-nest
+    runtime: node
+    buildCommand: npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: DB_SSL
+        value: "true"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 7d
