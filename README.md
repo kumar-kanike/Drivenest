@@ -4,9 +4,13 @@ A full-stack vehicle rental web app: browse vehicles, book by date, pay (demo pa
 
 **Tech stack:** React.js (Vite, React Router) · Node.js + Express.js · MySQL · JWT authentication · bcrypt password hashing
 
-## Project structure
 
+Live at : https://kumar-kanike.github.io/Drivenest/
+
+
+## Project structure
 ```
+
 Drivenest/
 ├── backend/                 Node.js + Express REST API
 │   ├── server.js            App entry point (also serves the built website)
